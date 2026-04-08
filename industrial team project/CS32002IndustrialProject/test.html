@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ATM Diagnostic System Verification</title>
+    <style>
+        body { font-family: sans-serif; max-width: 900px; margin: 20px auto; padding: 0 20px; line-height: 1.6; background-color: #f4f7f6; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        h2 { border-bottom: 2px solid #007bff; padding-bottom: 10px; color: #333; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        .btn-group { display: flex; gap: 10px; }
+        button { padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; color: white; font-weight: bold; }
+        .btn-data { background-color: #28a745; }
+        .btn-diag { background-color: #007bff; }
+        button:hover { opacity: 0.9; }
+        pre { background: #272822; color: #f8f8f2; padding: 15px; border-radius: 5px; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word; }
+        .loading { color: #666; font-style: italic; }
+    </style>
+</head>
+<body>
+
+    <h1>ATM Telemetry Verification Panel</h1>
+
+    <div class="card">
+        <h2>Query Parameters</h2>
+        <div class="form-group">
+            <label>ATM ID:</label>
+            <input type="text" id="atm_id" value="ATM-GB-0001" placeholder="e.g., ATM-GB-0001">
+        </div>
+        <div class="form-group">
+            <label>Start Time (ISO Format):</label>
+            <input type="text" id="start_time" value="2026-03-05T08:00:00.000Z">
+        </div>
+        <div class="form-group">
+            <label>End Time (ISO Format):</label>
+            <input type="text" id="end_time" value="2026-03-05T08:00:00.000Z">
+        </div>
+        <div class="btn-group">
+            <button class="btn-data" onclick="fetchData()">1. Fetch Raw Data List</button>
+            <button class="btn-diag" onclick="fetchDiagnostic()">2. Generate AI Diagnostic Report</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Output Results</h2>
+        <div id="status" class="loading">Waiting for action...</div>
+        <pre id="output">// Results will be displayed here</pre>
+    </div>
+
+    <script>
+        const BASE_URL = 'http://103.167.151.254:41318';
+
+        async function callApi(endpoint) {
+            const atm_id = document.getElementById('atm_id').value;
+            const start_time = document.getElementById('start_time').value;
+            const end_time = document.getElementById('end_time').value;
+            const output = document.getElementById('output');
+            const status = document.getElementById('status');
+
+            status.innerText = `Requesting ${endpoint}...`;
+            output.innerText = 'Loading...';
+
+            const url = `${BASE_URL}${endpoint}?atm_id=${atm_id}&start_time=${start_time}&end_time=${end_time}`;
+
+            try {
+                const response = await fetch(url);
+                const data = await response.json();
+
+                if (!response.ok) {
+                    status.innerText = 'Error!';
+                    output.innerText = JSON.stringify(data, null, 2);
+                } else {
+                    status.innerText = 'Success';
+                    // Format output for diagnostic reports
+                    if (data.report) {
+                        output.innerText = `[Summary]: ${data.summary}\n[Data Points]: ${data.data_points_analyzed}\n\n${data.report}`;
+                    } else {
+                        output.innerText = JSON.stringify(data, null, 2);
+                    }
+                }
+            } catch (error) {
+                status.innerText = 'Failed to connect to backend';
+                output.innerText = `Please ensure the backend service is running at ${BASE_URL} and CORS is enabled.\n\nError Message: ${error.message}`;
+            }
+        }
+
+        function fetchData() {
+            callApi('/api/data');
+        }
+
+        function fetchDiagnostic() {
+            callApi('/api/diagnostic/range');
+        }
+    </script>
+</body>
+</html>

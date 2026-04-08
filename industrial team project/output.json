@@ -1,0 +1,1406 @@
+[
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:00:00.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0101",
+                "session_id": null,
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "STARTUP",
+                "message": "ATM client application started successfully. Self-test passed.",
+                "component": "BootManager",
+                "thread_id": 1,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "12.4",
+                "memory_used_mb": "1843.2",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "44.99",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "51200",
+                "disk_free_gb": "18.4",
+                "network_bytes_sent_per_sec": "12288",
+                "network_bytes_recv_per_sec": "8192",
+                "network_errors": "0",
+                "process_count": "72",
+                "system_uptime_seconds": "864000",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k001-0001",
+                "correlation_id": null,
+                "atm_status": "Online",
+                "transaction_rate_tps": 1.2,
+                "response_time_ms": 290,
+                "transaction_volume": 12,
+                "transaction_success_rate": 100.0,
+                "transaction_failure_reason": "NONE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 0,
+                "kafka_offset": 1001
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:05:12.221Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0001-aabb",
+                "correlation_id": "corr-0001-aabb-ccdd-eeff",
+                "transaction_id": "txn-0001-1122-3344",
+                "event_type": "TRANSACTION_START",
+                "message": "Withdrawal transaction initiated.",
+                "component": "TransactionManager",
+                "thread_id": 4,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:05:14.534Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0001-aabb",
+                "correlation_id": "corr-0001-aabb-ccdd-eeff",
+                "transaction_id": "txn-0001-1122-3344",
+                "event_type": "TRANSACTION_END",
+                "message": "Transaction completed successfully. Amount dispensed: 100.00",
+                "component": "TransactionManager",
+                "thread_id": 4,
+                "response_time_ms": 312,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:12:45.100Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0002-bbcc",
+                "correlation_id": "corr-0002-bbcc-ddee-ff00",
+                "transaction_id": "txn-0002-2233-4455",
+                "event_type": "TRANSACTION_START",
+                "message": "Balance enquiry initiated.",
+                "component": "TransactionManager",
+                "thread_id": 4,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:12:46.420Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0002-bbcc",
+                "correlation_id": "corr-0002-bbcc-ddee-ff00",
+                "transaction_id": "txn-0002-2233-4455",
+                "event_type": "TRANSACTION_END",
+                "message": "Balance enquiry completed successfully.",
+                "component": "TransactionManager",
+                "thread_id": 4,
+                "response_time_ms": 148,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:30:01.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "WARN",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0010-xxyy",
+                "correlation_id": "corr-0010-xxyy-aabb-1234",
+                "transaction_id": "txn-0010-aaaa-bbbb",
+                "event_type": "TRANSACTION_START",
+                "message": "Withdrawal transaction initiated. Host response slower than expected.",
+                "component": "TransactionManager",
+                "thread_id": 5,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:30:04.200Z",
+        "atm_application_log": [
+            {
+                "log_level": "WARN",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0010-xxyy",
+                "correlation_id": "corr-0010-xxyy-aabb-1234",
+                "transaction_id": "txn-0010-aaaa-bbbb",
+                "event_type": "TRANSACTION_END",
+                "message": "Transaction completed but response time exceeded threshold. Amount dispensed: 200.00",
+                "component": "TransactionManager",
+                "thread_id": 5,
+                "response_time_ms": 3200,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:31:10.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "ERROR",
+                "location_code": "LOC-0101",
+                "session_id": "sess-0011-xyzw",
+                "correlation_id": "corr-0011-xyzw-ccdd-5678",
+                "transaction_id": "txn-0011-cccc-dddd",
+                "event_type": "TIMEOUT",
+                "message": "Transaction timed out waiting for host authorisation response.",
+                "component": "NetworkClient",
+                "thread_id": 5,
+                "response_time_ms": 30000,
+                "error_code": "ERR-0012",
+                "error_detail": "SocketTimeoutException: Read timed out after 30000ms waiting for host response.",
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T09:45:00.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "WARN",
+                "location_code": "LOC-0202",
+                "session_id": "sess-0020-mmnn",
+                "correlation_id": "corr-0020-mmnn-eeff-9012",
+                "transaction_id": "txn-0020-eeee-ffff",
+                "event_type": "TRANSACTION_START",
+                "message": "Withdrawal transaction initiated. System resources under pressure.",
+                "component": "TransactionManager",
+                "thread_id": 3,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "88.2",
+                "memory_used_mb": "3993.6",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "97.50",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "409600",
+                "disk_free_gb": "18.0",
+                "network_bytes_sent_per_sec": "2048",
+                "network_bytes_recv_per_sec": "1024",
+                "network_errors": "14",
+                "process_count": "87",
+                "system_uptime_seconds": "726300",
+                "event_log_errors_last_min": "18"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T09:45:31.500Z",
+        "atm_application_log": [
+            {
+                "log_level": "ERROR",
+                "location_code": "LOC-0202",
+                "session_id": "sess-0020-mmnn",
+                "correlation_id": "corr-0020-mmnn-eeff-9012",
+                "transaction_id": "txn-0020-eeee-ffff",
+                "event_type": "TIMEOUT",
+                "message": "Transaction processing stalled. Suspected OS memory paging. Operation aborted.",
+                "component": "TransactionManager",
+                "thread_id": 3,
+                "response_time_ms": 31500,
+                "error_code": "ERR-0031",
+                "error_detail": "System.Threading.ThreadAbortException: Thread was being aborted. Possible memory pressure causing paging delay.",
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0003",
+        "timestamp": "2026-03-05T10:00:00.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "ERROR",
+                "location_code": "LOC-0303",
+                "session_id": null,
+                "correlation_id": "corr-0030-nnet-disc-0001",
+                "transaction_id": null,
+                "event_type": "NETWORK_DISCONNECT",
+                "message": "Network connection to Terminal Handler lost. Attempting reconnection.",
+                "component": "NetworkClient",
+                "thread_id": 2,
+                "response_time_ms": null,
+                "error_code": "ERR-0040",
+                "error_detail": "IOException: Connection reset by peer. Remote endpoint: 10.0.0.50:8443",
+                "atm_status": "Offline",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0003",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "10.2",
+                "memory_used_mb": "2048.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "50.00",
+                "disk_read_bytes_per_sec": "163840",
+                "disk_write_bytes_per_sec": "32768",
+                "disk_free_gb": "17.5",
+                "network_bytes_sent_per_sec": "0",
+                "network_bytes_recv_per_sec": "0",
+                "network_errors": "0",
+                "process_count": "68",
+                "system_uptime_seconds": "601800",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k003-0061",
+                "correlation_id": "corr-0030-nnet-disc-0001",
+                "atm_status": "Offline",
+                "transaction_rate_tps": 0.0,
+                "response_time_ms": 0,
+                "transaction_volume": 92,
+                "transaction_success_rate": 0.0,
+                "transaction_failure_reason": "HOST_UNAVAILABLE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 2,
+                "kafka_offset": 3061
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0003",
+        "timestamp": "2026-03-05T10:00:45.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "ERROR",
+                "location_code": "LOC-0303",
+                "session_id": "sess-0030-rrss",
+                "correlation_id": "corr-0031-rrss-gggg-3456",
+                "transaction_id": "txn-0030-gggg-hhhh",
+                "event_type": "TIMEOUT",
+                "message": "Transaction failed. No network connectivity to Terminal Handler.",
+                "component": "NetworkClient",
+                "thread_id": 6,
+                "response_time_ms": 30000,
+                "error_code": "ERR-0041",
+                "error_detail": "SocketException: Network is unreachable.",
+                "atm_status": "Offline",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0003",
+        "timestamp": "2026-03-05T10:02:10.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0303",
+                "session_id": null,
+                "correlation_id": "corr-0030-nnet-disc-0001",
+                "transaction_id": null,
+                "event_type": "NETWORK_CONNECT",
+                "message": "Network connection to Terminal Handler re-established after 130 seconds.",
+                "component": "NetworkClient",
+                "thread_id": 2,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0004",
+        "timestamp": "2026-03-05T08:30:00.000Z",
+        "atm_application_log": [
+            {
+                "log_level": "INFO",
+                "location_code": "LOC-0404",
+                "session_id": null,
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "STARTUP",
+                "message": "ATM client application started successfully.",
+                "component": "BootManager",
+                "thread_id": 1,
+                "response_time_ms": null,
+                "error_code": null,
+                "error_detail": null,
+                "atm_status": "Online",
+                "os_version": "Windows 10 LTSB 2016",
+                "app_version": "3.4.1-build.209"
+            }
+        ],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": null,
+        "timestamp": "2026-03-05T07:55:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "STARTUP",
+                "message": "Terminal Handler service started. Listening on port 8443. Connected to database. Kafka producer ready.",
+                "logger_name": "com.synthbank.terminalhandler.Application",
+                "thread_name": "main",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:05:12.350Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": "corr-0001-aabb-ccdd-eeff",
+                "transaction_id": "txn-0001-1122-3344",
+                "event_type": "REQUEST_RECEIVED",
+                "message": "Withdrawal authorisation request received from ATM-GB-0001.",
+                "logger_name": "com.synthbank.terminalhandler.TransactionService",
+                "thread_name": "http-nio-8443-exec-1",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:05:12.480Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": "corr-0001-aabb-ccdd-eeff",
+                "transaction_id": "txn-0001-1122-3344",
+                "event_type": "DB_QUERY",
+                "message": "Account authorisation query executed successfully.",
+                "logger_name": "com.synthbank.terminalhandler.repository.AccountRepository",
+                "thread_name": "http-nio-8443-exec-1",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": 18,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:05:12.660Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": "corr-0001-aabb-ccdd-eeff",
+                "transaction_id": "txn-0001-1122-3344",
+                "event_type": "RESPONSE_SENT",
+                "message": "Authorisation approved. Response sent to ATM-GB-0001.",
+                "logger_name": "com.synthbank.terminalhandler.TransactionService",
+                "thread_name": "http-nio-8443-exec-1",
+                "response_time_ms": 310,
+                "http_status_code": 200,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T09:00:01.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "WARN",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": "corr-0005-slow-db-0001",
+                "transaction_id": "txn-0005-slow-0001",
+                "event_type": "DB_QUERY",
+                "message": "Account authorisation query slow. Possible GC pause interference.",
+                "logger_name": "com.synthbank.terminalhandler.repository.AccountRepository",
+                "thread_name": "http-nio-8443-exec-3",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": 520,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:15:10.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "WARN",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": "corr-0006-slow-db-0002",
+                "transaction_id": "txn-0006-slow-0002",
+                "event_type": "DB_QUERY",
+                "message": "Account authorisation query very slow. JVM heap near capacity.",
+                "logger_name": "com.synthbank.terminalhandler.repository.AccountRepository",
+                "thread_name": "http-nio-8443-exec-5",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": 1840,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": null,
+        "timestamp": "2026-03-05T09:30:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "FATAL",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "a3f2b19c04d1",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "EXCEPTION",
+                "message": "Unhandled OutOfMemoryError. JVM terminating.",
+                "logger_name": "com.synthbank.terminalhandler.Application",
+                "thread_name": "http-nio-8443-exec-7",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": "java.lang.OutOfMemoryError",
+                "exception_message": "Java heap space. Requested array size exceeds VM limit.",
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": null,
+        "timestamp": "2026-03-05T09:30:15.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "b7e91d33ff02",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "STARTUP",
+                "message": "Terminal Handler service restarted after container restart. Reconnecting to database and Kafka.",
+                "logger_name": "com.synthbank.terminalhandler.Application",
+                "thread_name": "main",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": null,
+        "timestamp": "2026-03-05T09:33:40.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "FATAL",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "b7e91d33ff02",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "EXCEPTION",
+                "message": "Unhandled OutOfMemoryError. JVM terminating again.",
+                "logger_name": "com.synthbank.terminalhandler.Application",
+                "thread_name": "http-nio-8443-exec-2",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": "java.lang.OutOfMemoryError",
+                "exception_message": "Java heap space.",
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": null,
+        "timestamp": "2026-03-05T09:33:55.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "c9d04e55aa11",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "STARTUP",
+                "message": "Terminal Handler service restarted (restart count: 2). Reconnecting to database and Kafka.",
+                "logger_name": "com.synthbank.terminalhandler.Application",
+                "thread_name": "main",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0003",
+        "timestamp": "2026-03-05T10:00:01.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "ERROR",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "c9d04e55aa11",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": "corr-0030-nnet-disc-0001",
+                "transaction_id": null,
+                "event_type": "NETWORK_TIMEOUT",
+                "message": "ATM-GB-0003 connection dropped. No heartbeat received for 60 seconds. Marking ATM as Offline.",
+                "logger_name": "com.synthbank.terminalhandler.AtmConnectionManager",
+                "thread_name": "heartbeat-monitor-1",
+                "response_time_ms": null,
+                "http_status_code": null,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": null,
+        "timestamp": "2026-03-05T10:30:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [
+            {
+                "log_level": "INFO",
+                "service_name": "terminal-handler",
+                "service_version": "2.7.0-SNAPSHOT",
+                "container_id": "c9d04e55aa11",
+                "pod_name": "terminal-handler-pod-7d9f-xk2lp",
+                "correlation_id": null,
+                "transaction_id": null,
+                "event_type": "HEALTH_CHECK",
+                "message": "Health check passed. DB: OK. Kafka: OK. ATMs connected: 3/4.",
+                "logger_name": "com.synthbank.terminalhandler.HealthEndpoint",
+                "thread_name": "health-check-scheduler",
+                "response_time_ms": 12,
+                "http_status_code": 200,
+                "exception_class": null,
+                "exception_message": null,
+                "db_query_time_ms": null,
+                "environment": "prod-sim"
+            }
+        ],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T08:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "10.1",
+                "memory_used_mb": "1900.4",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "46.39",
+                "disk_read_bytes_per_sec": "196608",
+                "disk_write_bytes_per_sec": "40960",
+                "disk_free_gb": "19.1",
+                "network_bytes_sent_per_sec": "10240",
+                "network_bytes_recv_per_sec": "7168",
+                "network_errors": "0",
+                "process_count": "70",
+                "system_uptime_seconds": "720000",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k002-0001",
+                "correlation_id": null,
+                "atm_status": "Online",
+                "transaction_rate_tps": 0.9,
+                "response_time_ms": 305,
+                "transaction_volume": 9,
+                "transaction_success_rate": 100.0,
+                "transaction_failure_reason": "NONE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 1,
+                "kafka_offset": 2001
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0003",
+        "timestamp": "2026-03-05T08:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0003",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "11.8",
+                "memory_used_mb": "2048.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "50.00",
+                "disk_read_bytes_per_sec": "180224",
+                "disk_write_bytes_per_sec": "36864",
+                "disk_free_gb": "17.8",
+                "network_bytes_sent_per_sec": "11264",
+                "network_bytes_recv_per_sec": "8192",
+                "network_errors": "0",
+                "process_count": "68",
+                "system_uptime_seconds": "600000",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k003-0001",
+                "correlation_id": null,
+                "atm_status": "Online",
+                "transaction_rate_tps": 1.5,
+                "response_time_ms": 278,
+                "transaction_volume": 15,
+                "transaction_success_rate": 100.0,
+                "transaction_failure_reason": "NONE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 2,
+                "kafka_offset": 3001
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:30:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "19.0",
+                "memory_used_mb": "1925.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "47.00",
+                "disk_read_bytes_per_sec": "225280",
+                "disk_write_bytes_per_sec": "61440",
+                "disk_free_gb": "17.9",
+                "network_bytes_sent_per_sec": "14848",
+                "network_bytes_recv_per_sec": "9472",
+                "network_errors": "0",
+                "process_count": "74",
+                "system_uptime_seconds": "869400",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k001-0090",
+                "correlation_id": "corr-0010-xxyy-aabb-1234",
+                "atm_status": "Online",
+                "transaction_rate_tps": 0.4,
+                "response_time_ms": 3200,
+                "transaction_volume": 108,
+                "transaction_success_rate": 72.0,
+                "transaction_failure_reason": "NETWORK_TIMEOUT",
+                "failure_count": 8,
+                "window_duration_seconds": 60,
+                "kafka_partition": 0,
+                "kafka_offset": 1090
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:31:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k001-0091",
+                "correlation_id": "corr-0011-xyzw-ccdd-5678",
+                "atm_status": "Online",
+                "transaction_rate_tps": 0.1,
+                "response_time_ms": 30000,
+                "transaction_volume": 109,
+                "transaction_success_rate": 50.0,
+                "transaction_failure_reason": "NETWORK_TIMEOUT",
+                "failure_count": 14,
+                "window_duration_seconds": 60,
+                "kafka_partition": 0,
+                "kafka_offset": 1091
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0003",
+        "timestamp": "2026-03-05T09:59:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k003-0060",
+                "correlation_id": null,
+                "atm_status": "Out of Service",
+                "transaction_rate_tps": 0.0,
+                "response_time_ms": 0,
+                "transaction_volume": 92,
+                "transaction_success_rate": 0.0,
+                "transaction_failure_reason": "CASH_DISPENSE_ERROR",
+                "failure_count": 3,
+                "window_duration_seconds": 60,
+                "kafka_partition": 2,
+                "kafka_offset": 3060
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0004",
+        "timestamp": "2026-03-05T08:14:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k004-4050",
+                "correlation_id": null,
+                "atm_status": "Online",
+                "transaction_rate_tps": 1.1,
+                "response_time_ms": 300,
+                "transaction_volume": 50,
+                "transaction_success_rate": 100.0,
+                "transaction_failure_reason": "NONE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 3,
+                "kafka_offset": 4050
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0004",
+        "timestamp": "2026-03-05T08:15:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k004-4051",
+                "correlation_id": null,
+                "atm_status": null,
+                "transaction_rate_tps": null,
+                "response_time_ms": 310,
+                "transaction_volume": 51,
+                "transaction_success_rate": 100.0,
+                "transaction_failure_reason": "NONE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 3,
+                "kafka_offset": 4051
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0004",
+        "timestamp": "2026-03-05T10:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0004",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "10.0",
+                "memory_used_mb": "1710.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "41.75",
+                "disk_read_bytes_per_sec": "167936",
+                "disk_write_bytes_per_sec": "34816",
+                "disk_free_gb": "20.0",
+                "network_bytes_sent_per_sec": "9728",
+                "network_bytes_recv_per_sec": "6400",
+                "network_errors": "0",
+                "process_count": "65",
+                "system_uptime_seconds": "433800",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": [
+            {
+                "event_id": "evt-k004-4110",
+                "correlation_id": null,
+                "atm_status": "Online",
+                "transaction_rate_tps": 1.3,
+                "response_time_ms": 285,
+                "transaction_volume": 88,
+                "transaction_success_rate": 100.0,
+                "transaction_failure_reason": "NONE",
+                "failure_count": 0,
+                "window_duration_seconds": 60,
+                "kafka_partition": 3,
+                "kafka_offset": 4110
+            }
+        ]
+    },
+    {
+        "atm_id": "ATM-GB-0004",
+        "timestamp": "2026-03-05T08:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0004",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "9.5",
+                "memory_used_mb": "1700.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "41.50",
+                "disk_read_bytes_per_sec": "163840",
+                "disk_write_bytes_per_sec": "32768",
+                "disk_free_gb": "20.2",
+                "network_bytes_sent_per_sec": "9216",
+                "network_bytes_recv_per_sec": "6144",
+                "network_errors": "0",
+                "process_count": "65",
+                "system_uptime_seconds": "432000",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:15:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "13.1",
+                "memory_used_mb": "1856.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "45.31",
+                "disk_read_bytes_per_sec": "208896",
+                "disk_write_bytes_per_sec": "53248",
+                "disk_free_gb": "18.3",
+                "network_bytes_sent_per_sec": "12800",
+                "network_bytes_recv_per_sec": "8448",
+                "network_errors": "0",
+                "process_count": "72",
+                "system_uptime_seconds": "864900",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T08:15:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "10.5",
+                "memory_used_mb": "1980.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "48.34",
+                "disk_read_bytes_per_sec": "200704",
+                "disk_write_bytes_per_sec": "45056",
+                "disk_free_gb": "19.0",
+                "network_bytes_sent_per_sec": "10752",
+                "network_bytes_recv_per_sec": "7424",
+                "network_errors": "0",
+                "process_count": "71",
+                "system_uptime_seconds": "720900",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T08:30:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "14.0",
+                "memory_used_mb": "1870.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "45.65",
+                "disk_read_bytes_per_sec": "212992",
+                "disk_write_bytes_per_sec": "55296",
+                "disk_free_gb": "18.2",
+                "network_bytes_sent_per_sec": "13312",
+                "network_bytes_recv_per_sec": "8704",
+                "network_errors": "0",
+                "process_count": "73",
+                "system_uptime_seconds": "865800",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T08:30:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "11.2",
+                "memory_used_mb": "2100.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "51.27",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "49152",
+                "disk_free_gb": "18.9",
+                "network_bytes_sent_per_sec": "11264",
+                "network_bytes_recv_per_sec": "7680",
+                "network_errors": "0",
+                "process_count": "72",
+                "system_uptime_seconds": "721800",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T08:45:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "15.4",
+                "memory_used_mb": "2560.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "62.50",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "49152",
+                "disk_free_gb": "18.7",
+                "network_bytes_sent_per_sec": "11264",
+                "network_bytes_recv_per_sec": "7680",
+                "network_errors": "0",
+                "process_count": "73",
+                "system_uptime_seconds": "722700",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "15.2",
+                "memory_used_mb": "1890.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "46.14",
+                "disk_read_bytes_per_sec": "217088",
+                "disk_write_bytes_per_sec": "57344",
+                "disk_free_gb": "18.1",
+                "network_bytes_sent_per_sec": "13824",
+                "network_bytes_recv_per_sec": "8960",
+                "network_errors": "0",
+                "process_count": "74",
+                "system_uptime_seconds": "867600",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T09:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "28.7",
+                "memory_used_mb": "3276.8",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "80.00",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "49152",
+                "disk_free_gb": "18.5",
+                "network_bytes_sent_per_sec": "11264",
+                "network_bytes_recv_per_sec": "7680",
+                "network_errors": "1",
+                "process_count": "76",
+                "system_uptime_seconds": "723600",
+                "event_log_errors_last_min": "2"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:15:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "16.8",
+                "memory_used_mb": "1910.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "46.63",
+                "disk_read_bytes_per_sec": "221184",
+                "disk_write_bytes_per_sec": "59392",
+                "disk_free_gb": "18.0",
+                "network_bytes_sent_per_sec": "14336",
+                "network_bytes_recv_per_sec": "9216",
+                "network_errors": "0",
+                "process_count": "74",
+                "system_uptime_seconds": "868500",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T09:15:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "44.1",
+                "memory_used_mb": "3686.4",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "90.00",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "102400",
+                "disk_free_gb": "18.3",
+                "network_bytes_sent_per_sec": "8192",
+                "network_bytes_recv_per_sec": "5120",
+                "network_errors": "3",
+                "process_count": "79",
+                "system_uptime_seconds": "724500",
+                "event_log_errors_last_min": "5"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T09:30:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "71.3",
+                "memory_used_mb": "3891.2",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "95.00",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "204800",
+                "disk_free_gb": "18.1",
+                "network_bytes_sent_per_sec": "4096",
+                "network_bytes_recv_per_sec": "2048",
+                "network_errors": "8",
+                "process_count": "82",
+                "system_uptime_seconds": "725400",
+                "event_log_errors_last_min": "12"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T09:45:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "20.1",
+                "memory_used_mb": "1940.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "47.36",
+                "disk_read_bytes_per_sec": "229376",
+                "disk_write_bytes_per_sec": "63488",
+                "disk_free_gb": "17.8",
+                "network_bytes_sent_per_sec": "15360",
+                "network_bytes_recv_per_sec": "9728",
+                "network_errors": "0",
+                "process_count": "74",
+                "system_uptime_seconds": "870300",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0001",
+        "timestamp": "2026-03-05T10:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0001",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "21.0",
+                "memory_used_mb": "1955.0",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "47.73",
+                "disk_read_bytes_per_sec": "233472",
+                "disk_write_bytes_per_sec": "65536",
+                "disk_free_gb": "17.7",
+                "network_bytes_sent_per_sec": "15872",
+                "network_bytes_recv_per_sec": "9984",
+                "network_errors": "0",
+                "process_count": "74",
+                "system_uptime_seconds": "871200",
+                "event_log_errors_last_min": "0"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    },
+    {
+        "atm_id": "ATM-GB-0002",
+        "timestamp": "2026-03-05T10:00:00.000Z",
+        "atm_application_log": [],
+        "terminal_handler_app_log": [],
+        "windows_os_metrics": [
+            {
+                "hostname": "ATM-HOST-0002",
+                "os_version": "Windows 10 LTSB 2016 Build 14393",
+                "cpu_usage_percent": "91.5",
+                "memory_used_mb": "4044.8",
+                "memory_total_mb": "4096.0",
+                "memory_usage_percent": "98.75",
+                "disk_read_bytes_per_sec": "204800",
+                "disk_write_bytes_per_sec": "819200",
+                "disk_free_gb": "17.8",
+                "network_bytes_sent_per_sec": "1024",
+                "network_bytes_recv_per_sec": "512",
+                "network_errors": "22",
+                "process_count": "91",
+                "system_uptime_seconds": "727200",
+                "event_log_errors_last_min": "28"
+            }
+        ],
+        "kafka_atm_metrics_stream": []
+    }
+]

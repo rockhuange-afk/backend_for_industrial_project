@@ -1,0 +1,6 @@
+For the first two week, I was assign to data analysis group to finish "Intelligent Diagnostic Recommendation Engine"
+In week 2 client meeting, I war told to finish the backend development as backend team with xx. I thought that xx will find the rest of backend part or as least a MVP.
+I do not realize that xx have no idea at all about what we are doing in this project, he only come up with some Power BI file
+I expect that he use some auto script to generate Power BI file, but not
+In week 3 meeting, we realize that no one is developing backend, so I start, and ask xx to finish some part. But only get some ai generate file, which making no sense
+Only knew that we are use Mongo database in Wednesday week 3.
